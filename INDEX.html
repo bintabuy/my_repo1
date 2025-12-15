@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANAWA RENTALS KANO</title>
+</head>
+<body >
+ <h1 align ="center"><font color ="">KANAWA RENT PLC</font></h1>
+ <P align ="center"><font color ="brown">WE SPECIALIZE IN ALL TYPES OF RENTAL ACTIVITIES</font></P>
+ <hr size="6"  color="brown" >
+ <marquee behavior="alternate" direction="right" scrollamount="8"> <em><font color="brown">WELCOME TO KANAWA RENTALS </font></em></marquee>
+</br> 
+ 
+ 
+ <a href="#">HOME </a>&nbsp;&nbsp;&nbsp;&nbsp;
+
+  <a href="services.html">SERVICES</a>&nbsp;&nbsp;&nbsp;
+  
+ <a href="ABOUTUS.html">ABOUT US</a>&nbsp;&nbsp;&nbsp;
+ 
+ <a href="PHOTOS.html">PHOTOS</a>&nbsp;&nbsp;&nbsp;
+ 
+ <a href="REGISTRATION.html">REGISTRATION</a>&nbsp;&nbsp;&nbsp;
+ 
+  <a href="CONTACTUS.html">CONTACT US</a>&nbsp;&nbsp;&nbsp;
+
+     
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header / Hero */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1560184897-e31c0c5e0be0') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #873c21;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease forwards;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        header a {
+            padding: 12px 30px;
+            background: #873c21;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        header a:hover {
+            background: #4b0f04;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        /* Featured Properties */
+        section {
+            padding: 60px 20px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            font-size: 0.6rem;
+            color: #666;
+        }
+
+        /* About Section */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .about img {
+            flex: 1;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            margin-bottom: 20px;
+            color: #873c21;
+        }
+
+        /* Contact CTA */
+        .cta {
+            background: #873c21;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        .cta a {
+            background: white;
+            color: #873c21;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .cta a:hover {
+            background: #ffe0d1;
+            color: #873c21;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+        }
+
+        @media(max-width: 768px) {
+            header h1 {
+                font-size: 3rem;
+            }
+
+            header p {
+                font-size: 1.2rem;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>Kanawa Rentals</h1>
+        <p>Find Your Dream Home Effortlessly</p>
+        <a href="#properties">View Properties</a>
+    </header>
+
+    <!-- Featured Properties -->
+    <section id="properties">
+        <h2 style="text-align:center; margin-bottom:40px; color:#873c21;">Featured Properties</h2>
+        <div class="features">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1572120360610-d971b9c7a68f" alt="Property 1">
+                <div class="card-content">
+                    <h3>Luxury Apartment</h3>
+                    <p style="color: #873c21;">2 Bedrooms, 1 Bathroom, City View</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Property 2">
+                <div class="card-content">
+                    <h3>Cozy Studio</h3>
+                    <p style="color: #873c21;">1 Bedroom, Fully Furnished, Downtown</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2" alt="Property 3">
+                <div class="card-content">
+                    <h3>Modern Villa</h3>
+                    <p style="color: #873c21;">3 Bedrooms, Private Pool, Quiet Area</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <img src="https://images.unsplash.com/photo-1505691723518-34c5f94a7a72" alt="About Kanawa Rentals">
+        <div class="about-text">
+            <h2>About Kanawa Rentals</h2>
+            <p>At Kanawa Rentals, we believe in making your rental experience seamless and enjoyable. Whether you're looking for a cozy studio or a luxury villa, our curated listings ensure you find a place you can truly call home.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <h2>Ready to Find Your Perfect Home?</h2>
+        <a href="CONTACTUS.html">Contact Us Today</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Kanawa Rentals. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
+
+</body>
+</html>

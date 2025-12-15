@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER WITH US</title>
+</head>
+<body bgcolor="seablue">
+ <h1 align ="center"><font color ="peach">KANAWA RENT PLC</font></h1>
+ <P align ="center"><font color ="red">WE SPECIALIZE IN ALL TYPES OF RENTAL ACTIVITIES</font></P>
+ <hr size="6"  color="red" >
+ <marquee behavior="alternate" direction="right" scrollamount="8"> <em><font color="peach">WELCOME TO KANAWA RENTALS </font></em></marquee></br> 
+ 
+
+ <a href="INDEX.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;
+
+  <a href="services.html">SERVICES</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="ABOUTUS.html">ABOUT US</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="PHOTOS.html">PHOTOS</a>&nbsp;&nbsp;&nbsp;
+ 
+ <a href="#">REGISTRATION</a>&nbsp;&nbsp;&nbsp;
+
+  <a href="CONTACTUS.html">CONTACT US</a>&nbsp;&nbsp;&nbsp;
+<title>KANAWA Registration Form</title>
+<style>
+  :root{
+    --brand:#0b4670;
+    --accent:#0f6db0;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --input-border:#dde6ee;
+    --radius:10px;
+  }
+
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background:var(--bg);
+    color:#0b3142;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  .page {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 20px;
+  }
+
+  .card{
+    background:var(--card);
+    border-radius:14px;
+    box-shadow:0 10px 30px rgba(5,20,30,0.06);
+    padding:26px;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .header{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:8px;
+  }
+
+  .title {
+    margin:0;
+    font-size:28px;
+    color:var(--brand);
+    font-weight:700;
+  }
+  .subtitle{
+    margin:6px 0 0 0;
+    color:var(--muted);
+    font-size:14px;
+  }
+
+  .admin-btn{
+    background:var(--brand);
+    color:#fff;
+    padding:10px 16px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    display:inline-block;
+    margin-left:12px;
+  }
+
+  form {
+    margin-top:18px;
+  }
+
+  .grid {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:18px 28px;
+    align-items:start;
+  }
+
+  label{
+    display:block;
+    font-weight:700;
+    margin-bottom:8px;
+    color:var(--brand);
+  }
+
+  .field {
+    margin-bottom:10px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  select,
+  textarea,
+  .file-input {
+    width:100%;
+    box-sizing:border-box;
+    padding:10px 14px;
+    border:2px solid var(--input-border);
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    background:#fff;
+    color:#129032;
+  }
+
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  input[type="tel"]:focus,
+  select:focus,
+  textarea:focus {
+    box-shadow:0 4px 14px rgba(12,90,140,0.06);
+    border-color:var(--accent);
+  }
+  textarea {
+    min-height:110px;
+    resize:vertical;
+
+  }
+
+  .full-width {
+    grid-column: 1 / -1;
+  }
+
+  .file-label {
+    display:block;
+    margin-bottom:8px;
+    font-weight:700;
+    color:var(--brand);
+  }
+
+  .file-note {
+    font-size:13px;
+    color:var(--muted);
+    margin-top:8px;
+  }
+
+  .submit-row{
+    margin-top:18px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+
+  .btn-submit{
+    background:var(--brand);
+    color:#fff;
+    padding:14px 20px;
+    border-radius:10px;
+    border:0;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    width:100%;
+    max-width:420px;
+  }
+
+  .errors, .success {
+    padding:12px 14px;
+    border-radius:10px;
+    margin-bottom:14px;
+    font-size:14px;
+  }
+
+  .errors { background:#fff5f5; border:1px solid #f5c6cb; color:#7a0711; }
+  .success { background:#ecfdf5; border:1px solid #bbf7d0; color:#064e3b; }
+
+  .file-row{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+
+  /* Responsive */
+  @media (max-width:800px) {
+    .grid{grid-template-columns: 1fr;}
+    .admin-btn{padding:8px 12px;font-size:14px}
+    .title{font-size:22px}
+    .btn-submit{width:100%}
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="card" role="region" aria-label="Rotary registration form card">
+      <div class="header">
+        <div>
+          <h1 class="title">Rotary Registration Form</h1>
+          <div class="subtitle">Fill all required fields. Upload payment receipt (JPG/PNG/PDF) if available.</div>
+        </div>
+
+        <div>
+          <!-- Admin login (top-right) -->
+          <a href="INDEX.html" class="admin-btn" aria-label="Admin Login">Admin Login</a>
+        </div>
+      </div>
+
+      <!-- Feedback containers (hidden by default) -->
+      <div id="feedback"></div>
+
+      <form id="rotaryForm" novalidate>
+        <div class="grid">
+          <!-- First Name -->
+          <div class="field">
+            <label for="firstName">First Name <span aria-hidden="true">*</span></label>
+            <input id="firstName" name="firstName" type="text" required maxlength="100" placeholder="First name">
+          </div>
+
+          <!-- Last Name -->
+          <div class="field">
+            <label for="lastName">Last Name <span aria-hidden="true">*</span></label>
+            <input id="lastName" name="lastName" type="text" required maxlength="100" placeholder="Last name">
+          </div>
+
+          <!-- Middle Name -->
+          <div class="field">
+            <label for="middleName">Middle Name</label>
+            <input id="middleName" name="middleName" type="text" maxlength="100" placeholder="Middle name (optional)">
+          </div>
+
+          <!-- Email -->
+          <div class="field">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" required maxlength="200" placeholder="you@example.com">
+          </div>
+
+          <!-- Phone Number -->
+          <div class="field">
+            <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" required maxlength="30" placeholder="+234 801 234 5678">
+          </div>
+
+          <!-- Rotary Status -->
+          <div class="field">
+            <label for="status">Rotary Status <span aria-hidden="true">*</span></label>
+            <select id="status" name="status" required>
+              <option value="">Select Status</option>
+              <option value="member">Member</option>
+              <option value="rotaractor">Rotaractor</option>
+              <option value="guest">Guest</option>
+              <option value="past_member">Past Member</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Club Name (select) -->
+          <div class="field">
+            <label for="club">Club Name <span aria-hidden="true">*</span></label>
+            <select id="club" name="club" required>
+              <option value="">Select Club</option>
+              <option>Rotary Club of Central</option>
+              <option>Rotary Club of Downtown</option>
+              <option>Rotary Club of Riverside</option>
+              <option>Rotary Club of Sunrise</option>
+              <option>Rotary Club of Cityview</option>
+            </select>
+          </div>
+
+          <!-- Zone -->
+          <div class="field">
+            <label for="zone">Zone <span aria-hidden="true">*</span></label>
+            <select id="zone" name="zone" required>
+              <option value="">Select Zone</option>
+              <option>Zone 1</option>
+              <option>Zone 2</option>
+              <option>Zone 3</option>
+              <option>Zone 4</option>
+              <option>Zone 5</option>
+            </select>
+          </div>
+
+          <!-- Payment Receipt (file upload) full width -->
+          <div class="field full-width">
+            <label class="file-label" for="receipt">Payment Receipt (JPG, PNG, PDF) — optional</label>
+
+            <div class="file-row">
+              <input id="receipt" name="receipt" class="file-input" type="file"
+                     accept=".jpg,.jpeg,.png,application/pdf">
+            </div>
+
+            <div class="file-note">Max 5MB. If you don't upload, admin can accept manually later.</div>
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn-submit">Submit Registration</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script>
+(function(){
+  const form = document.getElementById('rotaryForm');
+  const feedback = document.getElementById('feedback');
+  const receiptInput = document.getElementById('receipt');
+  const MAX_BYTES = 5 * 1024 * 1024; // 5MB
+  const allowedTypes = [
+    'image/jpeg',
+    'image/png',
+    'application/pdf'
+  ];
+
+  function clearFeedback(){
+    feedback.innerHTML = '';
+  }
+
+  function showError(msg){
+    feedback.innerHTML = '<div class="errors" role="alert">' + msg + '</div>';
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  function showSuccess(msg){
+    feedback.innerHTML = '<div class="success" role="status">' + msg + '</div>';
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+ form.addEventListener('submit', function(e){
+    e.preventDefault();
+    clearFeedback();
+
+    // built-in validation
+    if (!form.reportValidity()) {
+      showError('Please fill all required fields correctly.');
+      return;
+    }
+
+    // file validation (if a file selected)
+    const file = receiptInput.files[0];
+    if (file) {
+      if (!allowedTypes.includes(file.type)) {
+        showError('Invalid file type. Please upload a JPG, PNG or PDF.');
+        return;
+      }
+      if (file.size > MAX_BYTES) {
+        showError('File too large. Max allowed file size is 5MB.');
+        return;
+      }
+    }
+
+    // If we had a server endpoint, here we'd submit the form via fetch/XHR.
+    // For demo, we simply show a success message and reset the optional fields.
+    showSuccess('Thanks — your registration has been received. Admin will contact you if needed.');
+    // Optionally clear subject fields but keep name/email for convenience (mimic image behavior)
+    // form.reset(); // uncomment to clear whole form
+  });
+
+  // Optional: show file name when a file chosen
+  receiptInput.addEventListener('change', function(){
+    const f = this.files[0];
+    if (!f) return;
+    if (!allowedTypes.includes(f.type)) {
+      showError('Invalid file type selected. Allowed: JPG, PNG, PDF.');
+      this.value = '';
+      return;
+    }
+    if (f.size > MAX_BYTES) {
+      showError('Selected file is too large. Max 5MB.');
+      this.value = '';
+      return;
+    }
+    clearFeedback();
+  });
+})();
+</script>
+</body>
+</html>
+
+</body>
+</html>

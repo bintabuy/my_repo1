@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHOTOS FROM KANAWA</title>
+</head>
+<body bgcolor="pink">
+ <h1 align ="center"><font color ="brown">KANAWA RENT PLC</font></h1>
+ <P align ="center"><font color ="white">WE SPECIALIZE IN ALL TYPES OF RENTAL ACTIVITIES</font></P>
+ <hr size="6"  color="brown" >
+ <marquee behavior="alternate" direction="right" scrollamount="8"> <em><font color="white">WELCOME TO KANAWA RENTALS </font></em></marquee></br> 
+ 
+
+ <a href="INDEX.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;
+
+  <a href="services.html">SERVICES</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="ABOUTUS.html">ABOUT US</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="#">PHOTOS</a>&nbsp;&nbsp;&nbsp;
+ 
+ <a href="REGISTRATION.html">REGISTRATION</a>&nbsp;&nbsp;&nbsp;
+
+  <a href="CONTACTUS.html">CONTACT US</a>&nbsp;&nbsp;&nbsp;
+  
+    <title>Kanawa Rentals - Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #873c18;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s, filter 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            filter: brightness(80%);
+        }
+
+        .gallery-item span {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: white;
+            font-weight: bold;
+            background: rgba(0,0,0,0.5);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        @media(max-width: 768px) {
+            h2 {
+                font-size: 2rem;
+            }
+            .gallery-item img {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="gallery">
+        <h2>Property Gallery</h2>
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1572120360610-d971b9c7a68f" alt="Luxury Apartment">
+                <span>Luxury Apartment</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Cozy Studio">
+                <span>Cozy Studio</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2" alt="Modern Villa">
+                <span>Modern Villa</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1505691723518-34c5f94a7a72" alt="Family Home">
+                <span>Family Home</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="Studio Apartment">
+                <span>Studio Apartment</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600585154443-8f9c9e5b6a7f" alt="Beachside Villa">
+                <span>Beachside Villa</span>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US</title>
+</head>
+<body bgcolor="beige">
+ <h1 align ="center"><font color ="brown">KANAWA RENT PLC</font></h1>
+ <P align ="center"><font color ="brown">WE SPECIALIZE IN ALL TYPES OF RENTAL ACTIVITIES</font></P>
+ <hr ><hr size="6"  color="brown" >
+ <marquee behavior="alternate" direction="left" scrollamount="8"> <em><font color="brown">WELCOME TO KANAWA RENTALS </font></em></marquee></br> 
+ 
+
+ <a href="INDEX.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;
+
+  <a href="services.html">SERVICES</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="ABOUTUS.html">ABOUT US</a>&nbsp;&nbsp;&nbsp;
+
+ <a href="PHOTOS.html">PHOTOS</a>&nbsp;&nbsp;&nbsp;
+ 
+ <a href="REGISTRATION.html">REGISTRATION</a>&nbsp;&nbsp;&nbsp;
+
+  <a href="#">CONTACT US</a>&nbsp;&nbsp;&nbsp;
+  
+
+<style>
+  /* Simple, modern Contact Us page CSS */
+  :root{
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --brand:#0b4670;
+    --accent:#0f6db0;
+    --radius:12px;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: Inter, "Segoe UI", Roboto, system-ui, Arial, sans-serif;
+    background:var(--bg);
+    color:#0b3142;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+  }
+
+  .wrap{
+    max-width:1100px;
+    margin:36px auto;
+    padding:20px;
+  }
+
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    box-shadow:0 12px 30px rgba(8,20,30,0.06);
+    overflow:hidden;
+    display:grid;
+    grid-template-columns: 1fr 420px;
+    gap:0;
+  }
+
+  /* Left: form, Right: contact details */
+  .left{
+    padding:28px;
+  }
+  .right{
+    background:linear-gradient(180deg,#f7fbff,#f3fafc);
+    padding:28px;
+    border-left:1px solid rgba(13,58,90,0.04);
+  }
+
+  h1{margin:0 0 6px;font-size:24px;color:var(--brand)}
+  p.lead{margin:0 0 18px;color:var(--muted)}
+  small{color:var(--muted)}
+
+  form{margin-top:8px}
+  fieldset{
+    border:1px solid #e6eef4;
+    padding:14px;
+    border-radius:10px;
+    margin:0 0 14px;
+  }
+  legend{font-weight:700;color:var(--brand);padding:0 8px}
+
+  .grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:12px;
+  }
+  .full{grid-column:1 / -1}
+  label{display:block;margin-bottom:6px;font-weight:600;color:var(--brand);font-size:13px}
+  input[type="text"], input[type="email"], input[type="tel"], select, textarea{
+    width:100%;
+    padding:10px 12px;
+    border:1px solid #d7e6ef;
+    border-radius:8px;
+    font-size:14px;
+    background:#fff;
+    color:#073041;
+  }
+  textarea{min-height:120px;resize:vertical}
+  .helper{font-size:13px;color:var(--muted);margin-top:6px}
+
+  .row-between{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+
+  .btn{
+    display:inline-block;
+    background:var(--brand);
+    color:#fff;
+    padding:10px 18px;
+    border-radius:10px;
+    border:0;
+    font-weight:700;
+    cursor:pointer;
+  }
+
+  /* Right column content */
+  .contact-block{margin-bottom:18px}
+  .contact-title{font-weight:700;color:#073041;margin-bottom:8px}
+  .contact-item{font-size:14px;color:#073041;margin-bottom:6px}
+  .hours{font-size:13px;color:var(--muted);margin-top:6px}
+  .socials{display:flex;gap:8px;margin-top:8px}
+  .socials a{
+    display:inline-block;padding:8px;border-radius:8px;background:#fff;border:1px solid #e6eef4;text-decoration:none;color:var(--brand);font-weight:600;font-size:13px;
+  }
+
+  .map{
+    width:100%;
+    height:200px;
+    border-radius:10px;
+    border:1px solid #e6eef4;
+    overflow:hidden;
+    background: linear-gradient(180deg,#ddeef9,#ffffff);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--muted);
+    font-size:14px;
+  }
+
+  footer.note{padding:12px 18px;background:#fbfdff;border-top:1px solid #eef6fb;font-size:13px;color:var(--muted);text-align:center}
+
+  /* Responsive */
+  @media (max-width:980px){
+    .card{grid-template-columns:1fr}
+    .right{border-left:none;border-top:1px solid rgba(13,58,90,0.04)}
+    .map{height:180px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="Contact us card">
+      <div class="left">
+        <h1>Contact Us</h1>
+        <p class="lead">Have a question or need help? Send us a message and we'll get back to you within 1–2 business days.</p>
+
+        <!-- Form: change action to your server endpoint -->
+        <form action="#" method="post" enctype="multipart/form-data" novalidate>
+          <fieldset>
+            <legend>Send a message</legend>
+
+            <div class="grid">
+              <div>
+                <label for="name">Full name *</label>
+                <input id="name" name="name" type="text" required maxlength="120" placeholder="Your name">
+              </div>
+
+              <div>
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" required maxlength="200" placeholder="you@example.com">
+              </div>
+
+              <div>
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" maxlength="40" placeholder="+234 801 234 5678">
+              </div>
+
+              <div>
+                <label for="reason">Reason for contacting *</label>
+                <select id="reason" name="reason" required>
+                  <option value="">Select a reason</option>
+                  <option value="general">General inquiry</option>
+                  <option value="support">Technical support</option>
+                  <option value="sales">Partnership / Sales</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="billing">Billing / Payment</option>
+                </select>
+              </div>
+
+              <div class="full">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" maxlength="200" placeholder="Short summary (optional)">
+              </div>
+
+              <div class="full">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required maxlength="4000" placeholder="Write your message here"></textarea>
+                <div class="helper">Please include any relevant details so we can help you faster.</div>
+              </div>
+
+              <div class="full">
+                <label for="attachment">Attachment (optional)</label>
+                <!-- MAX_FILE_SIZE value in bytes (5MB) - may help some server-side handlers -->
+                <input type="hidden" name="MAX_FILE_SIZE" value="5242880">
+                <input id="attachment" name="attachment" type="file" accept=".jpg,.jpeg,.png,application/pdf">
+                <div class="helper">Allowed: JPG, PNG, PDF. Max 5MB.</div>
+              </div>
+            </div>
+
+            <div style="margin-top:12px" class="row-between">
+              <small class="helper">By contacting us you agree to our response policy.</small>
+              <button type="submit" class="btn">Send message</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+
+      <aside class="right" aria-label="Contact information">
+        <div class="contact-block">
+          <div class="contact-title">Contact information</div>
+          <div class="contact-item"><strong>Email:</strong> <a href="mailto:KANAWA@example.com">KANAWA@example.com</a></div>
+          <div class="contact-item"><strong>Phone:</strong> <a href="tel:+2348012345678">+234 801 234 5678</a></div>
+          <div class="contact-item"><strong>Address:</strong> 12  KANAWA ROAD KANO NIGERIA</div>
+        </div>
+
+        <div class="contact-block">
+          <div class="contact-title">Business hours</div>
+          <div class="hours">
+            Mon–Fri: 09:00 — 17:00<br>
+            Sat: 10:00 — 14:00<br>
+            Sun: Closed
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="contact-title">Follow us</div>
+          <div class="socials" aria-hidden="false">
+            <a href="#" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" target="_blank" rel="noopener">Twitter</a>
+            <a href="#" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="contact-title">Location</div>
+          <!-- Replace the following div with a real embedded map iframe if you want -->
+          <div class="map" role="img" aria-label="Map placeholder">Map placeholder — embed Google Maps iframe here</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="note">Need immediate assistance? Call us at <a href="tel:+2348012345678">+234 801 234 5678</a></footer>
+  </div>
+</body>
+</html>
+
+</body>
+</html>
